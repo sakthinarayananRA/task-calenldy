@@ -1,4 +1,4 @@
-# Cartrabbit Full-Stack Setup
+# Cartrabbit Task Setup
 
 This document captures the working front-end and back-end flow for the booking system. It is intended as a quick reference for developers to run and maintain the app.
 
